@@ -1,0 +1,1 @@
+# plan-pastoral-2027-codema
